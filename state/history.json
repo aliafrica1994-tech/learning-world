@@ -61,17 +61,11 @@
   "حرف الجيم",
   "الرقم خمسة",
   "الخضروات اللذيذة وفوائدها",
-  "الحرف الإنجليزي إي"
+  "الحرف الإنجليزي إي",
+  "الماء وأهميته"
  ],
- "day": 44,
+ "day": 45,
  "archive": [
-  {
-   "day": 35,
-   "name": "long_day35.mp4",
-   "title_ar": "نتعلم الأشكال",
-   "title_en": "Learning Shapes",
-   "dur": 334
-  },
   {
    "day": 36,
    "name": "long_day36.mp4",
@@ -127,6 +121,13 @@
    "title_ar": "الحرف الإنجليزي إي",
    "title_en": "English Letter E",
    "dur": 204
+  },
+  {
+   "day": 44,
+   "name": "long_day44.mp4",
+   "title_ar": "الماء وأهميته",
+   "title_en": "Water and Its Importance",
+   "dur": 296
   }
  ]
 }
