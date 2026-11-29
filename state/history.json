@@ -62,17 +62,11 @@
   "الرقم خمسة",
   "الخضروات اللذيذة وفوائدها",
   "الحرف الإنجليزي إي",
-  "الماء وأهميته"
+  "الماء وأهميته",
+  "احترام الكبار"
  ],
- "day": 45,
+ "day": 46,
  "archive": [
-  {
-   "day": 36,
-   "name": "long_day36.mp4",
-   "title_ar": "رحلة في عالم الأشكال",
-   "title_en": "A Journey into the World of Shapes",
-   "dur": 314
-  },
   {
    "day": 37,
    "name": "long_day37.mp4",
@@ -128,6 +122,13 @@
    "title_ar": "الماء وأهميته",
    "title_en": "Water and Its Importance",
    "dur": 296
+  },
+  {
+   "day": 45,
+   "name": "long_day45.mp4",
+   "title_ar": "احترام الكبار",
+   "title_en": "Respecting Elders",
+   "dur": 338
   }
  ]
 }
