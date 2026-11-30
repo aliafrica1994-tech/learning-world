@@ -63,17 +63,11 @@
   "الخضروات اللذيذة وفوائدها",
   "الحرف الإنجليزي إي",
   "الماء وأهميته",
-  "احترام الكبار"
+  "احترام الكبار",
+  "من أين يأتي المطر؟"
  ],
- "day": 46,
+ "day": 47,
  "archive": [
-  {
-   "day": 37,
-   "name": "long_day37.mp4",
-   "title_ar": "نتعرف على الألوان",
-   "title_en": "Let's Learn Colors",
-   "dur": 240
-  },
   {
    "day": 38,
    "name": "long_day38.mp4",
@@ -129,6 +123,13 @@
    "title_ar": "احترام الكبار",
    "title_en": "Respecting Elders",
    "dur": 338
+  },
+  {
+   "day": 46,
+   "name": "long_day46.mp4",
+   "title_ar": "من أين يأتي المطر؟",
+   "title_en": "Where Does Rain Come From?",
+   "dur": 291
   }
  ]
 }
