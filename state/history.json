@@ -64,17 +64,11 @@
   "الحرف الإنجليزي إي",
   "الماء وأهميته",
   "احترام الكبار",
-  "من أين يأتي المطر؟"
+  "من أين يأتي المطر؟",
+  "قصة القطة التي ضاعت وعادت"
  ],
- "day": 47,
+ "day": 48,
  "archive": [
-  {
-   "day": 38,
-   "name": "long_day38.mp4",
-   "title_ar": "لعبة التحدي: العدّ والأنماط 4",
-   "title_en": "Counting & Patterns Game 4",
-   "dur": 326
-  },
   {
    "day": 39,
    "name": "long_day39.mp4",
@@ -130,6 +124,13 @@
    "title_ar": "من أين يأتي المطر؟",
    "title_en": "Where Does Rain Come From?",
    "dur": 291
+  },
+  {
+   "day": 47,
+   "name": "long_day47.mp4",
+   "title_ar": "قصة القطة التي ضاعت وعادت",
+   "title_en": "The Story of the Lost Cat Who Returned",
+   "dur": 307
   }
  ]
 }
