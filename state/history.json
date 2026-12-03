@@ -65,17 +65,11 @@
   "الماء وأهميته",
   "احترام الكبار",
   "من أين يأتي المطر؟",
-  "قصة القطة التي ضاعت وعادت"
+  "قصة القطة التي ضاعت وعادت",
+  "لعبة التحدي: العدّ والأنماط 5"
  ],
- "day": 48,
+ "day": 49,
  "archive": [
-  {
-   "day": 39,
-   "name": "long_day39.mp4",
-   "title_ar": "ألغاز الذكاء: من أنا؟ 4",
-   "title_en": "Riddle Challenge: Who Am I? 4",
-   "dur": 362
-  },
   {
    "day": 40,
    "name": "long_day40.mp4",
@@ -131,6 +125,13 @@
    "title_ar": "قصة القطة التي ضاعت وعادت",
    "title_en": "The Story of the Lost Cat Who Returned",
    "dur": 307
+  },
+  {
+   "day": 48,
+   "name": "long_day48.mp4",
+   "title_ar": "لعبة التحدي: العدّ والأنماط 5",
+   "title_en": "Counting & Patterns Game 5",
+   "dur": 326
   }
  ]
 }
