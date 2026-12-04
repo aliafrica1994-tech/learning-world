@@ -66,17 +66,11 @@
   "احترام الكبار",
   "من أين يأتي المطر؟",
   "قصة القطة التي ضاعت وعادت",
-  "لعبة التحدي: العدّ والأنماط 5"
+  "لعبة التحدي: العدّ والأنماط 5",
+  "ألغاز الذكاء: من أنا؟ 5"
  ],
- "day": 49,
+ "day": 50,
  "archive": [
-  {
-   "day": 40,
-   "name": "long_day40.mp4",
-   "title_ar": "حرف الجيم",
-   "title_en": "Arabic Letter Jeem",
-   "dur": 255
-  },
   {
    "day": 41,
    "name": "long_day41.mp4",
@@ -132,6 +126,13 @@
    "title_ar": "لعبة التحدي: العدّ والأنماط 5",
    "title_en": "Counting & Patterns Game 5",
    "dur": 326
+  },
+  {
+   "day": 49,
+   "name": "long_day49.mp4",
+   "title_ar": "ألغاز الذكاء: من أنا؟ 5",
+   "title_en": "Riddle Challenge: Who Am I? 5",
+   "dur": 360
   }
  ]
 }
