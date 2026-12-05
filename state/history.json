@@ -67,17 +67,11 @@
   "من أين يأتي المطر؟",
   "قصة القطة التي ضاعت وعادت",
   "لعبة التحدي: العدّ والأنماط 5",
-  "ألغاز الذكاء: من أنا؟ 5"
+  "ألغاز الذكاء: من أنا؟ 5",
+  "حرف الحاء"
  ],
- "day": 50,
+ "day": 51,
  "archive": [
-  {
-   "day": 41,
-   "name": "long_day41.mp4",
-   "title_ar": "الرقم خمسة",
-   "title_en": "Number 5 - Five",
-   "dur": 215
-  },
   {
    "day": 42,
    "name": "long_day42.mp4",
@@ -133,6 +127,13 @@
    "title_ar": "ألغاز الذكاء: من أنا؟ 5",
    "title_en": "Riddle Challenge: Who Am I? 5",
    "dur": 360
+  },
+  {
+   "day": 50,
+   "name": "long_day50.mp4",
+   "title_ar": "حرف الحاء",
+   "title_en": "Arabic Letter Haa",
+   "dur": 254
   }
  ]
 }
