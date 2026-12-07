@@ -69,17 +69,11 @@
   "لعبة التحدي: العدّ والأنماط 5",
   "ألغاز الذكاء: من أنا؟ 5",
   "حرف الحاء",
-  "الرقم ستة"
+  "الرقم ستة",
+  "أجزاء جسمي الرائعة"
  ],
- "day": 52,
+ "day": 53,
  "archive": [
-  {
-   "day": 43,
-   "name": "long_day43.mp4",
-   "title_ar": "الحرف الإنجليزي إي",
-   "title_en": "English Letter E",
-   "dur": 204
-  },
   {
    "day": 44,
    "name": "long_day44.mp4",
@@ -135,6 +129,13 @@
    "title_ar": "الرقم ستة",
    "title_en": "Number 6 - Six",
    "dur": 215
+  },
+  {
+   "day": 52,
+   "name": "long_day52.mp4",
+   "title_ar": "أجزاء جسمي الرائعة",
+   "title_en": "My Wonderful Body Parts",
+   "dur": 311
   }
  ]
 }
