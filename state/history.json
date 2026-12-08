@@ -70,17 +70,11 @@
   "ألغاز الذكاء: من أنا؟ 5",
   "حرف الحاء",
   "الرقم ستة",
-  "أجزاء جسمي الرائعة"
+  "أجزاء جسمي الرائعة",
+  "الحرف الإنجليزي إف"
  ],
- "day": 53,
+ "day": 54,
  "archive": [
-  {
-   "day": 44,
-   "name": "long_day44.mp4",
-   "title_ar": "الماء وأهميته",
-   "title_en": "Water and Its Importance",
-   "dur": 296
-  },
   {
    "day": 45,
    "name": "long_day45.mp4",
@@ -136,6 +130,13 @@
    "title_ar": "أجزاء جسمي الرائعة",
    "title_en": "My Wonderful Body Parts",
    "dur": 311
+  },
+  {
+   "day": 53,
+   "name": "long_day53.mp4",
+   "title_ar": "الحرف الإنجليزي إف",
+   "title_en": "English Letter F",
+   "dur": 205
   }
  ]
 }
