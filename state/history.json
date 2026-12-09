@@ -71,17 +71,11 @@
   "حرف الحاء",
   "الرقم ستة",
   "أجزاء جسمي الرائعة",
-  "الحرف الإنجليزي إف"
+  "الحرف الإنجليزي إف",
+  "الفصول الأربعة"
  ],
- "day": 54,
+ "day": 55,
  "archive": [
-  {
-   "day": 45,
-   "name": "long_day45.mp4",
-   "title_ar": "احترام الكبار",
-   "title_en": "Respecting Elders",
-   "dur": 338
-  },
   {
    "day": 46,
    "name": "long_day46.mp4",
@@ -137,6 +131,13 @@
    "title_ar": "الحرف الإنجليزي إف",
    "title_en": "English Letter F",
    "dur": 205
+  },
+  {
+   "day": 54,
+   "name": "long_day54.mp4",
+   "title_ar": "الفصول الأربعة",
+   "title_en": "The Four Seasons",
+   "dur": 317
   }
  ]
 }
