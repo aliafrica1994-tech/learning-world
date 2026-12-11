@@ -72,17 +72,11 @@
   "الرقم ستة",
   "أجزاء جسمي الرائعة",
   "الحرف الإنجليزي إف",
-  "الفصول الأربعة"
+  "الفصول الأربعة",
+  "بر الوالدين"
  ],
- "day": 55,
+ "day": 56,
  "archive": [
-  {
-   "day": 46,
-   "name": "long_day46.mp4",
-   "title_ar": "من أين يأتي المطر؟",
-   "title_en": "Where Does Rain Come From?",
-   "dur": 291
-  },
   {
    "day": 47,
    "name": "long_day47.mp4",
@@ -138,6 +132,13 @@
    "title_ar": "الفصول الأربعة",
    "title_en": "The Four Seasons",
    "dur": 317
+  },
+  {
+   "day": 55,
+   "name": "long_day55.mp4",
+   "title_ar": "بر الوالدين",
+   "title_en": "Honoring Parents",
+   "dur": 320
   }
  ]
 }
