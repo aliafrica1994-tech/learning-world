@@ -74,17 +74,11 @@
   "الحرف الإنجليزي إف",
   "الفصول الأربعة",
   "بر الوالدين",
-  "أشكال من حولنا في البيت"
+  "أشكال من حولنا في البيت",
+  "قصة الشجرة الكريمة"
  ],
- "day": 57,
+ "day": 58,
  "archive": [
-  {
-   "day": 48,
-   "name": "long_day48.mp4",
-   "title_ar": "لعبة التحدي: العدّ والأنماط 5",
-   "title_en": "Counting & Patterns Game 5",
-   "dur": 326
-  },
   {
    "day": 49,
    "name": "long_day49.mp4",
@@ -140,6 +134,13 @@
    "title_ar": "أشكال من حولنا في البيت",
    "title_en": "Shapes Around Us at Home",
    "dur": 331
+  },
+  {
+   "day": 57,
+   "name": "long_day57.mp4",
+   "title_ar": "قصة الشجرة الكريمة",
+   "title_en": "The Story of the Generous Tree",
+   "dur": 313
   }
  ]
 }
