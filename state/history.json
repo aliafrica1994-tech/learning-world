@@ -73,17 +73,11 @@
   "أجزاء جسمي الرائعة",
   "الحرف الإنجليزي إف",
   "الفصول الأربعة",
-  "بر الوالدين"
+  "بر الوالدين",
+  "أشكال من حولنا في البيت"
  ],
- "day": 56,
+ "day": 57,
  "archive": [
-  {
-   "day": 47,
-   "name": "long_day47.mp4",
-   "title_ar": "قصة القطة التي ضاعت وعادت",
-   "title_en": "The Story of the Lost Cat Who Returned",
-   "dur": 307
-  },
   {
    "day": 48,
    "name": "long_day48.mp4",
@@ -139,6 +133,13 @@
    "title_ar": "بر الوالدين",
    "title_en": "Honoring Parents",
    "dur": 320
+  },
+  {
+   "day": 56,
+   "name": "long_day56.mp4",
+   "title_ar": "أشكال من حولنا في البيت",
+   "title_en": "Shapes Around Us at Home",
+   "dur": 331
   }
  ]
 }
