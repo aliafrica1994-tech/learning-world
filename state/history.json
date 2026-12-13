@@ -75,17 +75,11 @@
   "الفصول الأربعة",
   "بر الوالدين",
   "أشكال من حولنا في البيت",
-  "قصة الشجرة الكريمة"
+  "قصة الشجرة الكريمة",
+  "لعبة التحدي: العدّ والأنماط 6"
  ],
- "day": 58,
+ "day": 59,
  "archive": [
-  {
-   "day": 49,
-   "name": "long_day49.mp4",
-   "title_ar": "ألغاز الذكاء: من أنا؟ 5",
-   "title_en": "Riddle Challenge: Who Am I? 5",
-   "dur": 360
-  },
   {
    "day": 50,
    "name": "long_day50.mp4",
@@ -141,6 +135,13 @@
    "title_ar": "قصة الشجرة الكريمة",
    "title_en": "The Story of the Generous Tree",
    "dur": 313
+  },
+  {
+   "day": 58,
+   "name": "long_day58.mp4",
+   "title_ar": "لعبة التحدي: العدّ والأنماط 6",
+   "title_en": "Counting & Patterns Game 6",
+   "dur": 326
   }
  ]
 }
