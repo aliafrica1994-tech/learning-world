@@ -78,17 +78,11 @@
   "قصة الشجرة الكريمة",
   "لعبة التحدي: العدّ والأنماط 6",
   "ألغاز الذكاء: من أنا؟ 6",
-  "حرف الخاء"
+  "حرف الخاء",
+  "الرقم سبعة"
  ],
- "day": 61,
+ "day": 62,
  "archive": [
-  {
-   "day": 52,
-   "name": "long_day52.mp4",
-   "title_ar": "أجزاء جسمي الرائعة",
-   "title_en": "My Wonderful Body Parts",
-   "dur": 311
-  },
   {
    "day": 53,
    "name": "long_day53.mp4",
@@ -144,6 +138,13 @@
    "title_ar": "حرف الخاء",
    "title_en": "Arabic Letter Khaa",
    "dur": 253
+  },
+  {
+   "day": 61,
+   "name": "long_day61.mp4",
+   "title_ar": "الرقم سبعة",
+   "title_en": "Number 7 - Seven",
+   "dur": 217
   }
  ]
 }
