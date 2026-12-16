@@ -77,17 +77,11 @@
   "أشكال من حولنا في البيت",
   "قصة الشجرة الكريمة",
   "لعبة التحدي: العدّ والأنماط 6",
-  "ألغاز الذكاء: من أنا؟ 6"
+  "ألغاز الذكاء: من أنا؟ 6",
+  "حرف الخاء"
  ],
- "day": 60,
+ "day": 61,
  "archive": [
-  {
-   "day": 51,
-   "name": "long_day51.mp4",
-   "title_ar": "الرقم ستة",
-   "title_en": "Number 6 - Six",
-   "dur": 215
-  },
   {
    "day": 52,
    "name": "long_day52.mp4",
@@ -143,6 +137,13 @@
    "title_ar": "ألغاز الذكاء: من أنا؟ 6",
    "title_en": "Riddle Challenge: Who Am I? 6",
    "dur": 361
+  },
+  {
+   "day": 60,
+   "name": "long_day60.mp4",
+   "title_ar": "حرف الخاء",
+   "title_en": "Arabic Letter Khaa",
+   "dur": 253
   }
  ]
 }
