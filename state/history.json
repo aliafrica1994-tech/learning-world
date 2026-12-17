@@ -79,17 +79,11 @@
   "لعبة التحدي: العدّ والأنماط 6",
   "ألغاز الذكاء: من أنا؟ 6",
   "حرف الخاء",
-  "الرقم سبعة"
+  "الرقم سبعة",
+  "الحواس الخمس"
  ],
- "day": 62,
+ "day": 63,
  "archive": [
-  {
-   "day": 53,
-   "name": "long_day53.mp4",
-   "title_ar": "الحرف الإنجليزي إف",
-   "title_en": "English Letter F",
-   "dur": 205
-  },
   {
    "day": 54,
    "name": "long_day54.mp4",
@@ -145,6 +139,13 @@
    "title_ar": "الرقم سبعة",
    "title_en": "Number 7 - Seven",
    "dur": 217
+  },
+  {
+   "day": 62,
+   "name": "long_day62.mp4",
+   "title_ar": "الحواس الخمس",
+   "title_en": "The Five Senses",
+   "dur": 307
   }
  ]
 }
