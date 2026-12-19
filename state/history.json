@@ -81,17 +81,11 @@
   "حرف الخاء",
   "الرقم سبعة",
   "الحواس الخمس",
-  "الحرف الإنجليزي جي"
+  "الحرف الإنجليزي جي",
+  "كوكبنا الجميل: الكرة الأرضية"
  ],
- "day": 64,
+ "day": 65,
  "archive": [
-  {
-   "day": 55,
-   "name": "long_day55.mp4",
-   "title_ar": "بر الوالدين",
-   "title_en": "Honoring Parents",
-   "dur": 320
-  },
   {
    "day": 56,
    "name": "long_day56.mp4",
@@ -147,6 +141,13 @@
    "title_ar": "الحرف الإنجليزي جي",
    "title_en": "English Letter G",
    "dur": 207
+  },
+  {
+   "day": 64,
+   "name": "long_day64.mp4",
+   "title_ar": "كوكبنا الجميل: الكرة الأرضية",
+   "title_en": "Our Beautiful Planet: Planet Earth",
+   "dur": 316
   }
  ]
 }
