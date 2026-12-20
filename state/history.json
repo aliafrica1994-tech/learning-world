@@ -82,17 +82,11 @@
   "الرقم سبعة",
   "الحواس الخمس",
   "الحرف الإنجليزي جي",
-  "كوكبنا الجميل: الكرة الأرضية"
+  "كوكبنا الجميل: الكرة الأرضية",
+  "الاعتذار والتسامح"
  ],
- "day": 65,
+ "day": 66,
  "archive": [
-  {
-   "day": 56,
-   "name": "long_day56.mp4",
-   "title_ar": "أشكال من حولنا في البيت",
-   "title_en": "Shapes Around Us at Home",
-   "dur": 331
-  },
   {
    "day": 57,
    "name": "long_day57.mp4",
@@ -148,6 +142,13 @@
    "title_ar": "كوكبنا الجميل: الكرة الأرضية",
    "title_en": "Our Beautiful Planet: Planet Earth",
    "dur": 316
+  },
+  {
+   "day": 65,
+   "name": "long_day65.mp4",
+   "title_ar": "الاعتذار والتسامح",
+   "title_en": "Apology and Forgiveness",
+   "dur": 330
   }
  ]
 }
