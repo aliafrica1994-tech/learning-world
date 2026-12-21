@@ -83,17 +83,11 @@
   "الحواس الخمس",
   "الحرف الإنجليزي جي",
   "كوكبنا الجميل: الكرة الأرضية",
-  "الاعتذار والتسامح"
+  "الاعتذار والتسامح",
+  "أيام الأسبوع"
  ],
- "day": 66,
+ "day": 67,
  "archive": [
-  {
-   "day": 57,
-   "name": "long_day57.mp4",
-   "title_ar": "قصة الشجرة الكريمة",
-   "title_en": "The Story of the Generous Tree",
-   "dur": 313
-  },
   {
    "day": 58,
    "name": "long_day58.mp4",
@@ -149,6 +143,13 @@
    "title_ar": "الاعتذار والتسامح",
    "title_en": "Apology and Forgiveness",
    "dur": 330
+  },
+  {
+   "day": 66,
+   "name": "long_day66.mp4",
+   "title_ar": "أيام الأسبوع",
+   "title_en": "Days of the Week",
+   "dur": 312
   }
  ]
 }
