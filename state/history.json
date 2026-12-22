@@ -84,17 +84,11 @@
   "الحرف الإنجليزي جي",
   "كوكبنا الجميل: الكرة الأرضية",
   "الاعتذار والتسامح",
-  "أيام الأسبوع"
+  "أيام الأسبوع",
+  "نعدّ من واحد إلى خمسة"
  ],
- "day": 67,
+ "day": 68,
  "archive": [
-  {
-   "day": 58,
-   "name": "long_day58.mp4",
-   "title_ar": "لعبة التحدي: العدّ والأنماط 6",
-   "title_en": "Counting & Patterns Game 6",
-   "dur": 326
-  },
   {
    "day": 59,
    "name": "long_day59.mp4",
@@ -150,6 +144,13 @@
    "title_ar": "أيام الأسبوع",
    "title_en": "Days of the Week",
    "dur": 312
+  },
+  {
+   "day": 67,
+   "name": "long_day67.mp4",
+   "title_ar": "نعدّ من واحد إلى خمسة",
+   "title_en": "Counting One to Five",
+   "dur": 357
   }
  ]
 }
