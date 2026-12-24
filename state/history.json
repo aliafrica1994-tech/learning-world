@@ -86,17 +86,11 @@
   "الاعتذار والتسامح",
   "أيام الأسبوع",
   "نعدّ من واحد إلى خمسة",
-  "لعبة التحدي: العدّ والأنماط 7"
+  "لعبة التحدي: العدّ والأنماط 7",
+  "ألغاز الذكاء: من أنا؟ 7"
  ],
- "day": 69,
+ "day": 70,
  "archive": [
-  {
-   "day": 60,
-   "name": "long_day60.mp4",
-   "title_ar": "حرف الخاء",
-   "title_en": "Arabic Letter Khaa",
-   "dur": 253
-  },
   {
    "day": 61,
    "name": "long_day61.mp4",
@@ -152,6 +146,13 @@
    "title_ar": "لعبة التحدي: العدّ والأنماط 7",
    "title_en": "Counting & Patterns Game 7",
    "dur": 325
+  },
+  {
+   "day": 69,
+   "name": "long_day69.mp4",
+   "title_ar": "ألغاز الذكاء: من أنا؟ 7",
+   "title_en": "Riddle Challenge: Who Am I? 7",
+   "dur": 363
   }
  ]
 }
