@@ -87,17 +87,11 @@
   "أيام الأسبوع",
   "نعدّ من واحد إلى خمسة",
   "لعبة التحدي: العدّ والأنماط 7",
-  "ألغاز الذكاء: من أنا؟ 7"
+  "ألغاز الذكاء: من أنا؟ 7",
+  "حرف الدال"
  ],
- "day": 70,
+ "day": 71,
  "archive": [
-  {
-   "day": 61,
-   "name": "long_day61.mp4",
-   "title_ar": "الرقم سبعة",
-   "title_en": "Number 7 - Seven",
-   "dur": 217
-  },
   {
    "day": 62,
    "name": "long_day62.mp4",
@@ -153,6 +147,13 @@
    "title_ar": "ألغاز الذكاء: من أنا؟ 7",
    "title_en": "Riddle Challenge: Who Am I? 7",
    "dur": 363
+  },
+  {
+   "day": 70,
+   "name": "long_day70.mp4",
+   "title_ar": "حرف الدال",
+   "title_en": "Arabic Letter Dal",
+   "dur": 254
   }
  ]
 }
