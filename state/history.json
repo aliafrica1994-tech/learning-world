@@ -88,17 +88,11 @@
   "نعدّ من واحد إلى خمسة",
   "لعبة التحدي: العدّ والأنماط 7",
   "ألغاز الذكاء: من أنا؟ 7",
-  "حرف الدال"
+  "حرف الدال",
+  "الرقم ثمانية"
  ],
- "day": 71,
+ "day": 72,
  "archive": [
-  {
-   "day": 62,
-   "name": "long_day62.mp4",
-   "title_ar": "الحواس الخمس",
-   "title_en": "The Five Senses",
-   "dur": 307
-  },
   {
    "day": 63,
    "name": "long_day63.mp4",
@@ -154,6 +148,13 @@
    "title_ar": "حرف الدال",
    "title_en": "Arabic Letter Dal",
    "dur": 254
+  },
+  {
+   "day": 71,
+   "name": "long_day71.mp4",
+   "title_ar": "الرقم ثمانية",
+   "title_en": "Number 8 - Eight",
+   "dur": 220
   }
  ]
 }
