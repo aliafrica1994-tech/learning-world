@@ -89,17 +89,11 @@
   "لعبة التحدي: العدّ والأنماط 7",
   "ألغاز الذكاء: من أنا؟ 7",
   "حرف الدال",
-  "الرقم ثمانية"
+  "الرقم ثمانية",
+  "أفراد عائلتي الجميلة"
  ],
- "day": 72,
+ "day": 73,
  "archive": [
-  {
-   "day": 63,
-   "name": "long_day63.mp4",
-   "title_ar": "الحرف الإنجليزي جي",
-   "title_en": "English Letter G",
-   "dur": 207
-  },
   {
    "day": 64,
    "name": "long_day64.mp4",
@@ -155,6 +149,13 @@
    "title_ar": "الرقم ثمانية",
    "title_en": "Number 8 - Eight",
    "dur": 220
+  },
+  {
+   "day": 72,
+   "name": "long_day72.mp4",
+   "title_ar": "أفراد عائلتي الجميلة",
+   "title_en": "My Beautiful Family",
+   "dur": 314
   }
  ]
 }
