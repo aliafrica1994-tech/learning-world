@@ -90,17 +90,11 @@
   "ألغاز الذكاء: من أنا؟ 7",
   "حرف الدال",
   "الرقم ثمانية",
-  "أفراد عائلتي الجميلة"
+  "أفراد عائلتي الجميلة",
+  "الحرف الإنجليزي إتش"
  ],
- "day": 73,
+ "day": 74,
  "archive": [
-  {
-   "day": 64,
-   "name": "long_day64.mp4",
-   "title_ar": "كوكبنا الجميل: الكرة الأرضية",
-   "title_en": "Our Beautiful Planet: Planet Earth",
-   "dur": 316
-  },
   {
    "day": 65,
    "name": "long_day65.mp4",
@@ -156,6 +150,13 @@
    "title_ar": "أفراد عائلتي الجميلة",
    "title_en": "My Beautiful Family",
    "dur": 314
+  },
+  {
+   "day": 73,
+   "name": "long_day73.mp4",
+   "title_ar": "الحرف الإنجليزي إتش",
+   "title_en": "English Letter H",
+   "dur": 207
   }
  ]
 }
