@@ -91,17 +91,11 @@
   "حرف الدال",
   "الرقم ثمانية",
   "أفراد عائلتي الجميلة",
-  "الحرف الإنجليزي إتش"
+  "الحرف الإنجليزي إتش",
+  "الجاذبية: سر سقوط الأشياء"
  ],
- "day": 74,
+ "day": 75,
  "archive": [
-  {
-   "day": 65,
-   "name": "long_day65.mp4",
-   "title_ar": "الاعتذار والتسامح",
-   "title_en": "Apology and Forgiveness",
-   "dur": 330
-  },
   {
    "day": 66,
    "name": "long_day66.mp4",
@@ -157,6 +151,13 @@
    "title_ar": "الحرف الإنجليزي إتش",
    "title_en": "English Letter H",
    "dur": 207
+  },
+  {
+   "day": 74,
+   "name": "long_day74.mp4",
+   "title_ar": "الجاذبية: سر سقوط الأشياء",
+   "title_en": "Gravity: Why Things Fall",
+   "dur": 320
   }
  ]
 }
