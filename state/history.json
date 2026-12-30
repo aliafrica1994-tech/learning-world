@@ -92,17 +92,11 @@
   "الرقم ثمانية",
   "أفراد عائلتي الجميلة",
   "الحرف الإنجليزي إتش",
-  "الجاذبية: سر سقوط الأشياء"
+  "الجاذبية: سر سقوط الأشياء",
+  "متعة المشاركة مع الأصدقاء"
  ],
- "day": 75,
+ "day": 76,
  "archive": [
-  {
-   "day": 66,
-   "name": "long_day66.mp4",
-   "title_ar": "أيام الأسبوع",
-   "title_en": "Days of the Week",
-   "dur": 312
-  },
   {
    "day": 67,
    "name": "long_day67.mp4",
@@ -158,6 +152,13 @@
    "title_ar": "الجاذبية: سر سقوط الأشياء",
    "title_en": "Gravity: Why Things Fall",
    "dur": 320
+  },
+  {
+   "day": 75,
+   "name": "long_day75.mp4",
+   "title_ar": "متعة المشاركة مع الأصدقاء",
+   "title_en": "The Joy of Sharing with Friends",
+   "dur": 310
   }
  ]
 }
