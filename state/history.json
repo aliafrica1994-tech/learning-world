@@ -93,17 +93,11 @@
   "أفراد عائلتي الجميلة",
   "الحرف الإنجليزي إتش",
   "الجاذبية: سر سقوط الأشياء",
-  "متعة المشاركة مع الأصدقاء"
+  "متعة المشاركة مع الأصدقاء",
+  "شهور السنة"
  ],
- "day": 76,
+ "day": 77,
  "archive": [
-  {
-   "day": 67,
-   "name": "long_day67.mp4",
-   "title_ar": "نعدّ من واحد إلى خمسة",
-   "title_en": "Counting One to Five",
-   "dur": 357
-  },
   {
    "day": 68,
    "name": "long_day68.mp4",
@@ -159,6 +153,13 @@
    "title_ar": "متعة المشاركة مع الأصدقاء",
    "title_en": "The Joy of Sharing with Friends",
    "dur": 310
+  },
+  {
+   "day": 76,
+   "name": "long_day76.mp4",
+   "title_ar": "شهور السنة",
+   "title_en": "Months of the Year",
+   "dur": 313
   }
  ]
 }
