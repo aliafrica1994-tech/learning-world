@@ -94,17 +94,11 @@
   "الحرف الإنجليزي إتش",
   "الجاذبية: سر سقوط الأشياء",
   "متعة المشاركة مع الأصدقاء",
-  "شهور السنة"
+  "شهور السنة",
+  "قصة الفيل الصغير والأدب"
  ],
- "day": 77,
+ "day": 78,
  "archive": [
-  {
-   "day": 68,
-   "name": "long_day68.mp4",
-   "title_ar": "لعبة التحدي: العدّ والأنماط 7",
-   "title_en": "Counting & Patterns Game 7",
-   "dur": 325
-  },
   {
    "day": 69,
    "name": "long_day69.mp4",
@@ -160,6 +154,13 @@
    "title_ar": "شهور السنة",
    "title_en": "Months of the Year",
    "dur": 313
+  },
+  {
+   "day": 77,
+   "name": "long_day77.mp4",
+   "title_ar": "قصة الفيل الصغير والأدب",
+   "title_en": "The Little Elephant and Good Manners",
+   "dur": 339
   }
  ]
 }
