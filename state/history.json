@@ -95,17 +95,11 @@
   "الجاذبية: سر سقوط الأشياء",
   "متعة المشاركة مع الأصدقاء",
   "شهور السنة",
-  "قصة الفيل الصغير والأدب"
+  "قصة الفيل الصغير والأدب",
+  "لعبة التحدي: العدّ والأنماط 8"
  ],
- "day": 78,
+ "day": 79,
  "archive": [
-  {
-   "day": 69,
-   "name": "long_day69.mp4",
-   "title_ar": "ألغاز الذكاء: من أنا؟ 7",
-   "title_en": "Riddle Challenge: Who Am I? 7",
-   "dur": 363
-  },
   {
    "day": 70,
    "name": "long_day70.mp4",
@@ -161,6 +155,13 @@
    "title_ar": "قصة الفيل الصغير والأدب",
    "title_en": "The Little Elephant and Good Manners",
    "dur": 339
+  },
+  {
+   "day": 78,
+   "name": "long_day78.mp4",
+   "title_ar": "لعبة التحدي: العدّ والأنماط 8",
+   "title_en": "Counting & Patterns Game 8",
+   "dur": 327
   }
  ]
 }
